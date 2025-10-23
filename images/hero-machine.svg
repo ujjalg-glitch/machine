@@ -1,0 +1,97 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d2d2d;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="machineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a4a4a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#666666;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffed4e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="steelGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a8a8a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a0a0a0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="400" fill="url(#bgGradient)"/>
+  
+  <!-- Main Machine Base -->
+  <rect x="80" y="200" width="440" height="120" rx="15" fill="url(#steelGradient)" stroke="#ffd700" stroke-width="2"/>
+  
+  <!-- Feed Hopper (Large) -->
+  <polygon points="120,200 500,200 480,120 140,120" fill="url(#machineGradient)" stroke="#ffd700" stroke-width="2"/>
+  <rect x="130" y="120" width="350" height="20" fill="#333"/>
+  
+  <!-- Auger System (Screw Conveyor) -->
+  <rect x="200" y="180" width="20" height="20" fill="#666"/>
+  <rect x="220" y="180" width="20" height="20" fill="#666"/>
+  <rect x="240" y="180" width="20" height="20" fill="#666"/>
+  <rect x="260" y="180" width="20" height="20" fill="#666"/>
+  <rect x="280" y="180" width="20" height="20" fill="#666"/>
+  <rect x="300" y="180" width="20" height="20" fill="#666"/>
+  <rect x="320" y="180" width="20" height="20" fill="#666"/>
+  <rect x="340" y="180" width="20" height="20" fill="#666"/>
+  <rect x="360" y="180" width="20" height="20" fill="#666"/>
+  
+  <!-- Motor Housing -->
+  <rect x="400" y="160" width="80" height="60" rx="10" fill="url(#steelGradient)" stroke="#ffd700" stroke-width="2"/>
+  <circle cx="420" cy="180" r="8" fill="#333"/>
+  <rect x="415" y="175" width="10" height="10" fill="#ffd700"/>
+  
+  <!-- Feeding Lines (Realistic Troughs) -->
+  <rect x="100" y="280" width="80" height="25" rx="3" fill="url(#accentGradient)"/>
+  <rect x="200" y="280" width="80" height="25" rx="3" fill="url(#accentGradient)"/>
+  <rect x="300" y="280" width="80" height="25" rx="3" fill="url(#accentGradient)"/>
+  <rect x="400" y="280" width="80" height="25" rx="3" fill="url(#accentGradient)"/>
+  
+  <!-- Feed Distribution Pipes -->
+  <rect x="150" y="220" width="8" height="60" fill="#666"/>
+  <rect x="250" y="220" width="8" height="60" fill="#666"/>
+  <rect x="350" y="220" width="8" height="60" fill="#666"/>
+  <rect x="450" y="220" width="8" height="60" fill="#666"/>
+  
+  <!-- Control Panel (Realistic) -->
+  <rect x="500" y="160" width="60" height="80" rx="8" fill="#333" stroke="#ffd700" stroke-width="2"/>
+  <rect x="510" y="170" width="40" height="20" fill="#000"/>
+  <text x="530" y="185" text-anchor="middle" fill="#00ff00" font-family="monospace" font-size="8">ON</text>
+  <circle cx="520" cy="200" r="4" fill="#ffd700"/>
+  <circle cx="540" cy="200" r="4" fill="#ffd700"/>
+  <rect x="515" y="210" width="30" height="8" fill="#666"/>
+  <rect x="515" y="225" width="30" height="8" fill="#666"/>
+  
+  <!-- Support Structure -->
+  <rect x="90" y="320" width="20" height="40" fill="#444"/>
+  <rect x="200" y="320" width="20" height="40" fill="#444"/>
+  <rect x="300" y="320" width="20" height="40" fill="#444"/>
+  <rect x="400" y="320" width="20" height="40" fill="#444"/>
+  <rect x="500" y="320" width="20" height="40" fill="#444"/>
+  
+  <!-- Feed Pellets (Realistic) -->
+  <circle cx="120" y="290" r="2" fill="#8B4513"/>
+  <circle cx="125" y="292" r="2" fill="#8B4513"/>
+  <circle cx="130" y="290" r="2" fill="#8B4513"/>
+  <circle cx="220" y="290" r="2" fill="#8B4513"/>
+  <circle cx="225" y="292" r="2" fill="#8B4513"/>
+  <circle cx="230" y="290" r="2" fill="#8B4513"/>
+  <circle cx="320" y="290" r="2" fill="#8B4513"/>
+  <circle cx="325" y="292" r="2" fill="#8B4513"/>
+  <circle cx="330" y="290" r="2" fill="#8B4513"/>
+  <circle cx="420" y="290" r="2" fill="#8B4513"/>
+  <circle cx="425" y="292" r="2" fill="#8B4513"/>
+  <circle cx="430" y="290" r="2" fill="#8B4513"/>
+  
+  <!-- Title -->
+  <text x="300" y="50" text-anchor="middle" fill="#ffd700" font-family="Arial, sans-serif" font-size="24" font-weight="bold">Professional Chicken Feeding Machine</text>
+  
+  <!-- Decorative Elements -->
+  <circle cx="50" cy="80" r="3" fill="#ffd700" opacity="0.6"/>
+  <circle cx="550" cy="80" r="3" fill="#ffd700" opacity="0.6"/>
+  <circle cx="50" cy="320" r="3" fill="#ffd700" opacity="0.6"/>
+  <circle cx="550" cy="320" r="3" fill="#ffd700" opacity="0.6"/>
+</svg>

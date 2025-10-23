@@ -1,0 +1,117 @@
+<svg width="500" height="400" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d2d2d;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="machineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a4a4a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#666666;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffed4e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="steelGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a8a8a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a0a0a0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="500" height="400" fill="url(#bgGradient)"/>
+  
+  <!-- Main Machine System -->
+  <rect x="50" y="150" width="400" height="200" rx="15" fill="url(#steelGradient)" stroke="#ffd700" stroke-width="3"/>
+  
+  <!-- Central Control Unit -->
+  <rect x="200" y="170" width="100" height="60" rx="8" fill="#333" stroke="#ffd700" stroke-width="2"/>
+  <circle cx="220" cy="190" r="5" fill="#ffd700"/>
+  <circle cx="240" cy="190" r="5" fill="#ffd700"/>
+  <circle cx="260" cy="190" r="5" fill="#ffd700"/>
+  <circle cx="280" cy="190" r="5" fill="#ffd700"/>
+  
+  <!-- Feed Storage Hoppers -->
+  <polygon points="80,150 120,150 100,100" fill="url(#machineGradient)" stroke="#ffd700" stroke-width="2"/>
+  <polygon points="380,150 420,150 400,100" fill="url(#machineGradient)" stroke="#ffd700" stroke-width="2"/>
+  
+  <!-- Auger Conveyor System -->
+  <rect x="120" y="200" width="80" height="20" fill="#666"/>
+  <rect x="125" y="202" width="6" height="16" fill="#888"/>
+  <rect x="135" y="202" width="6" height="16" fill="#888"/>
+  <rect x="145" y="202" width="6" height="16" fill="#888"/>
+  <rect x="155" y="202" width="6" height="16" fill="#888"/>
+  <rect x="165" y="202" width="6" height="16" fill="#888"/>
+  <rect x="175" y="202" width="6" height="16" fill="#888"/>
+  <rect x="185" y="202" width="6" height="16" fill="#888"/>
+  <rect x="195" y="202" width="6" height="16" fill="#888"/>
+  
+  <rect x="300" y="200" width="80" height="20" fill="#666"/>
+  <rect x="305" y="202" width="6" height="16" fill="#888"/>
+  <rect x="315" y="202" width="6" height="16" fill="#888"/>
+  <rect x="325" y="202" width="6" height="16" fill="#888"/>
+  <rect x="335" y="202" width="6" height="16" fill="#888"/>
+  <rect x="345" y="202" width="6" height="16" fill="#888"/>
+  <rect x="355" y="202" width="6" height="16" fill="#888"/>
+  <rect x="365" y="202" width="6" height="16" fill="#888"/>
+  <rect x="375" y="202" width="6" height="16" fill="#888"/>
+  
+  <!-- Feeding Lines -->
+  <rect x="70" y="300" width="40" height="25" rx="3" fill="url(#accentGradient)"/>
+  <rect x="130" y="300" width="40" height="25" rx="3" fill="url(#accentGradient)"/>
+  <rect x="190" y="300" width="40" height="25" rx="3" fill="url(#accentGradient)"/>
+  <rect x="250" y="300" width="40" height="25" rx="3" fill="url(#accentGradient)"/>
+  <rect x="310" y="300" width="40" height="25" rx="3" fill="url(#accentGradient)"/>
+  <rect x="370" y="300" width="40" height="25" rx="3" fill="url(#accentGradient)"/>
+  
+  <!-- Support Structure -->
+  <rect x="60" y="325" width="20" height="40" fill="#444"/>
+  <rect x="130" y="325" width="20" height="40" fill="#444"/>
+  <rect x="200" y="325" width="20" height="40" fill="#444"/>
+  <rect x="270" y="325" width="20" height="40" fill="#444"/>
+  <rect x="340" y="325" width="20" height="40" fill="#444"/>
+  <rect x="410" y="325" width="20" height="40" fill="#444"/>
+  
+  <!-- Pipes and Connections -->
+  <rect x="100" y="100" width="8" height="50" fill="#666"/>
+  <rect x="200" y="100" width="8" height="50" fill="#666"/>
+  <rect x="300" y="100" width="8" height="50" fill="#666"/>
+  <rect x="400" y="100" width="8" height="50" fill="#666"/>
+  
+  <!-- Digital Display -->
+  <rect x="180" y="120" width="140" height="30" fill="#000" stroke="#ffd700" stroke-width="1"/>
+  <text x="250" y="140" text-anchor="middle" fill="#00ff00" font-family="monospace" font-size="12">SYSTEM READY</text>
+  
+  <!-- Feed Pellets -->
+  <circle cx="90" y="310" r="2" fill="#8B4513"/>
+  <circle cx="95" y="312" r="2" fill="#8B4513"/>
+  <circle cx="100" y="310" r="2" fill="#8B4513"/>
+  <circle cx="150" y="310" r="2" fill="#8B4513"/>
+  <circle cx="155" y="312" r="2" fill="#8B4513"/>
+  <circle cx="160" y="310" r="2" fill="#8B4513"/>
+  <circle cx="210" y="310" r="2" fill="#8B4513"/>
+  <circle cx="215" y="312" r="2" fill="#8B4513"/>
+  <circle cx="220" y="310" r="2" fill="#8B4513"/>
+  <circle cx="270" y="310" r="2" fill="#8B4513"/>
+  <circle cx="275" y="312" r="2" fill="#8B4513"/>
+  <circle cx="280" y="310" r="2" fill="#8B4513"/>
+  <circle cx="330" y="310" r="2" fill="#8B4513"/>
+  <circle cx="335" y="312" r="2" fill="#8B4513"/>
+  <circle cx="340" y="310" r="2" fill="#8B4513"/>
+  <circle cx="390" y="310" r="2" fill="#8B4513"/>
+  <circle cx="395" y="312" r="2" fill="#8B4513"/>
+  <circle cx="400" y="310" r="2" fill="#8B4513"/>
+  
+  <!-- Title -->
+  <text x="250" y="40" text-anchor="middle" fill="#ffd700" font-family="Arial, sans-serif" font-size="24" font-weight="bold">Advanced Feeding System</text>
+  
+  <!-- Specifications -->
+  <text x="50" y="380" fill="#ffd700" font-family="Arial, sans-serif" font-size="12">• Capacity: 10,000+ Birds</text>
+  <text x="250" y="380" fill="#ffd700" font-family="Arial, sans-serif" font-size="12">• Automated Control</text>
+  
+  <!-- Decorative Elements -->
+  <circle cx="30" cy="50" r="3" fill="#ffd700" opacity="0.6"/>
+  <circle cx="470" cy="50" r="3" fill="#ffd700" opacity="0.6"/>
+  <circle cx="30" cy="350" r="3" fill="#ffd700" opacity="0.6"/>
+  <circle cx="470" cy="350" r="3" fill="#ffd700" opacity="0.6"/>
+</svg>
